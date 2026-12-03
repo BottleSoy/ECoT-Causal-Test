@@ -1,0 +1,18 @@
+The Authors (2026)
+Companion artifact for:
+"When a Commitment Direction Is Not an Exploration Lever: A Cross-Model Audit"
+
+License scope:
+- Original source code and reproduction scripts in this package are licensed
+  under the Apache License, Version 2.0 (see LICENSE).
+- Original task seeds and result JSON files under data/ are licensed under
+  Creative Commons Attribution 4.0 International (CC BY 4.0; see data/LICENSE).
+
+Not included in this package:
+1. Third-party pretrained model weights (Qwen3.5-4B-Base, Qwen3.5-4B,
+   Qwen3.8-27B, gemma-4-12B-it, LFM2.5-24B-A2B). Model identifiers and
+   tokenizer/config fingerprints appear only as provenance; all weights remain
+   governed by their respective upstream licenses.
+2. Auxiliary single-model behavioral intervention vectors referenced by SHA-256
+   in data/results/q1_single_model_result_summary.json are not distributed
+   with this companion artifact.

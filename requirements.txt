@@ -1,0 +1,12 @@
+# Tested with Python 3.13.14
+
+# CPU analysis, statistical reporting, and paper figure/table reproduction
+numpy==2.5.3
+matplotlib==3.10.7
+
+# Optional: GPU model evaluation and continuation sampling (engine/q1x_core2.py, engine/q1x_sample.py)
+torch==2.14.0
+transformers==5.17.0
+peft==0.21.0
+safetensors==0.8.0
+accelerate==1.15.0

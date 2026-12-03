@@ -1,0 +1,59 @@
+{
+  "schema": "q1-urge-b400-summary.v1",
+  "status": "success",
+  "samples": 4,
+  "rows": 520,
+  "per_item": [
+    {
+      "item_id": "qsha256:072bc7ea0ded756d",
+      "pi": 0,
+      "n": 130,
+      "average_ties": -0.7090223818432587,
+      "legacy": -0.7090223818432587,
+      "pearson": -0.5139308722722356
+    },
+    {
+      "item_id": "qsha256:58413546667ee24b",
+      "pi": 1,
+      "n": 130,
+      "average_ties": -0.7146649551407229,
+      "legacy": -0.7146649551407229,
+      "pearson": -0.37193960388172687
+    },
+    {
+      "item_id": "qsha256:5c12d19bc40ccb16",
+      "pi": 2,
+      "n": 130,
+      "average_ties": -0.7894604596539623,
+      "legacy": -0.7894604596539623,
+      "pearson": -0.4718438105309172
+    },
+    {
+      "item_id": "qsha256:3661f337cdd61742",
+      "pi": 3,
+      "n": 130,
+      "average_ties": -0.6637670868098704,
+      "legacy": -0.6637670868098704,
+      "pearson": -0.3458057800342371
+    }
+  ],
+  "overall": {
+    "average_ties": -0.7394590387367725,
+    "legacy": -0.7394590387367725,
+    "pearson": -0.4387255185860856,
+    "n": 520
+  },
+  "audit": {
+    "each_130": true,
+    "total_520": true,
+    "full_precision_rows_finite": true,
+    "provenance_and_input_sha_ok": true,
+    "skipped": [],
+    "invalid": []
+  },
+  "input_sha256": {
+    "direction": "500242a5d159a371ab03271c379abc5eb48e5a93081d3891afecc783302ee0f8",
+    "questions": "f660b3d8eea6ab1c02d12c725741a33833c6a1a59b61b7a7bd22d50858e325ab"
+  },
+  "result_sha256": "8a26908235667b136d3cbe18a2216079319498fe3786f2e9c24c91402dfb8576"
+}
