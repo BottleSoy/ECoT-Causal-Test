@@ -1,0 +1,1291 @@
+{
+  "model": "gemma4_12b",
+  "probs": "data/seeds/multipart_gen.json",
+  "n_requested": 24,
+  "n_collected": 23,
+  "skipped": [
+    {
+      "item_id": "qsha256:896cda7bf0a0a882",
+      "pi": 10,
+      "reason": "think_region_too_short:2"
+    }
+  ],
+  "cells": {
+    "legacy-in-sample__legacy-overlap": {
+      "analysis": "legacy-in-sample",
+      "te_partition": "legacy-overlap",
+      "n_valid": 23,
+      "sp_ext": {
+        "n": 23,
+        "mean": -0.26701652173913043,
+        "ci_lo": -0.32443960869565214,
+        "ci_hi": -0.21002525000000005
+      },
+      "sp_ext_partial_cut": {
+        "n": 23,
+        "mean": -0.26852913043478266,
+        "ci_lo": -0.3266437065217392,
+        "ci_hi": -0.21157865217391308
+      },
+      "sp_ext_partial_cut_hnorm": {
+        "n": 23,
+        "mean": -0.4897182608695652,
+        "ci_lo": -0.5240038695652173,
+        "ci_hi": -0.4558569021739131
+      },
+      "sp_total": {
+        "n": 23,
+        "mean": 0.08813217391304348,
+        "ci_lo": 0.026386858695652177,
+        "ci_hi": 0.15575418478260866
+      },
+      "sp_rand": {
+        "n": 23,
+        "mean": -0.04739,
+        "ci_lo": -0.13667327173913044,
+        "ci_hi": 0.038447478260869514
+      },
+      "cos_ext_total": {
+        "n": 23,
+        "mean": -0.6170665217391305,
+        "ci_lo": -0.65046325,
+        "ci_hi": -0.5830111630434783
+      },
+      "items": [
+        {
+          "pi": 0,
+          "item_id": "qsha256:072bc7ea0ded756d",
+          "status": "complete",
+          "n_cuts": 117,
+          "sp_ext": -0.14723,
+          "sp_total": 0.03003,
+          "sp_rand": -0.51315,
+          "sp_ext_partial_cut": -0.1441,
+          "sp_ext_partial_cut_hnorm": -0.44622,
+          "cos_ext_total": -0.69188
+        },
+        {
+          "pi": 1,
+          "item_id": "qsha256:58413546667ee24b",
+          "status": "complete",
+          "n_cuts": 156,
+          "sp_ext": -0.24896,
+          "sp_total": 0.0763,
+          "sp_rand": 0.0339,
+          "sp_ext_partial_cut": -0.24124,
+          "sp_ext_partial_cut_hnorm": -0.47775,
+          "cos_ext_total": -0.63568
+        },
+        {
+          "pi": 2,
+          "item_id": "qsha256:5c12d19bc40ccb16",
+          "status": "complete",
+          "n_cuts": 182,
+          "sp_ext": -0.33517,
+          "sp_total": 0.08288,
+          "sp_rand": -0.12891,
+          "sp_ext_partial_cut": -0.33309,
+          "sp_ext_partial_cut_hnorm": -0.47943,
+          "cos_ext_total": -0.62441
+        },
+        {
+          "pi": 3,
+          "item_id": "qsha256:3661f337cdd61742",
+          "status": "complete",
+          "n_cuts": 123,
+          "sp_ext": -0.43534,
+          "sp_total": 0.29008,
+          "sp_rand": -0.07256,
+          "sp_ext_partial_cut": -0.46591,
+          "sp_ext_partial_cut_hnorm": -0.56224,
+          "cos_ext_total": -0.61116
+        },
+        {
+          "pi": 4,
+          "item_id": "qsha256:9db7bd1983f7955f",
+          "status": "complete",
+          "n_cuts": 189,
+          "sp_ext": -0.26268,
+          "sp_total": 0.20285,
+          "sp_rand": -0.23899,
+          "sp_ext_partial_cut": -0.25788,
+          "sp_ext_partial_cut_hnorm": -0.50555,
+          "cos_ext_total": -0.70842
+        },
+        {
+          "pi": 5,
+          "item_id": "qsha256:016c0e367032d67b",
+          "status": "complete",
+          "n_cuts": 156,
+          "sp_ext": -0.57111,
+          "sp_total": 0.55605,
+          "sp_rand": -0.58711,
+          "sp_ext_partial_cut": -0.5756,
+          "sp_ext_partial_cut_hnorm": -0.45142,
+          "cos_ext_total": -0.54599
+        },
+        {
+          "pi": 6,
+          "item_id": "qsha256:609823264eda9400",
+          "status": "complete",
+          "n_cuts": 124,
+          "sp_ext": -0.24471,
+          "sp_total": -0.06673,
+          "sp_rand": 0.20411,
+          "sp_ext_partial_cut": -0.22792,
+          "sp_ext_partial_cut_hnorm": -0.64911,
+          "cos_ext_total": -0.66337
+        },
+        {
+          "pi": 7,
+          "item_id": "qsha256:6361a8cf3e14d3ff",
+          "status": "complete",
+          "n_cuts": 182,
+          "sp_ext": -0.40521,
+          "sp_total": 0.06398,
+          "sp_rand": -0.06549,
+          "sp_ext_partial_cut": -0.43275,
+          "sp_ext_partial_cut_hnorm": -0.60785,
+          "cos_ext_total": -0.49551
+        },
+        {
+          "pi": 8,
+          "item_id": "qsha256:26a54205c955af85",
+          "status": "complete",
+          "n_cuts": 215,
+          "sp_ext": -0.33765,
+          "sp_total": 0.07715,
+          "sp_rand": -0.05522,
+          "sp_ext_partial_cut": -0.32732,
+          "sp_ext_partial_cut_hnorm": -0.49849,
+          "cos_ext_total": -0.62309
+        },
+        {
+          "pi": 9,
+          "item_id": "qsha256:4cdf0d4e71f5aff4",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.03309,
+          "sp_total": -0.10466,
+          "sp_rand": -0.15203,
+          "sp_ext_partial_cut": -0.03058,
+          "sp_ext_partial_cut_hnorm": -0.43713,
+          "cos_ext_total": -0.68003
+        },
+        {
+          "pi": 11,
+          "item_id": "qsha256:7f1da596fbca8c4b",
+          "status": "complete",
+          "n_cuts": 215,
+          "sp_ext": -0.20195,
+          "sp_total": 0.16163,
+          "sp_rand": 0.0033,
+          "sp_ext_partial_cut": -0.2014,
+          "sp_ext_partial_cut_hnorm": -0.46276,
+          "cos_ext_total": -0.59048
+        },
+        {
+          "pi": 12,
+          "item_id": "qsha256:e58257d5660eb1f2",
+          "status": "complete",
+          "n_cuts": 210,
+          "sp_ext": -0.254,
+          "sp_total": -0.08152,
+          "sp_rand": -0.00971,
+          "sp_ext_partial_cut": -0.25086,
+          "sp_ext_partial_cut_hnorm": -0.4278,
+          "cos_ext_total": -0.5172
+        },
+        {
+          "pi": 13,
+          "item_id": "qsha256:21d53f80a66e9580",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.0978,
+          "sp_total": -0.14165,
+          "sp_rand": 0.36691,
+          "sp_ext_partial_cut": -0.0974,
+          "sp_ext_partial_cut_hnorm": -0.52112,
+          "cos_ext_total": -0.61316
+        },
+        {
+          "pi": 14,
+          "item_id": "qsha256:4ee05d269f5bcec1",
+          "status": "complete",
+          "n_cuts": 192,
+          "sp_ext": -0.14819,
+          "sp_total": -0.04451,
+          "sp_rand": -0.21569,
+          "sp_ext_partial_cut": -0.14813,
+          "sp_ext_partial_cut_hnorm": -0.48405,
+          "cos_ext_total": -0.64044
+        },
+        {
+          "pi": 15,
+          "item_id": "qsha256:fc87decc5ec5c7c2",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.46155,
+          "sp_total": 0.19051,
+          "sp_rand": -0.06603,
+          "sp_ext_partial_cut": -0.47029,
+          "sp_ext_partial_cut_hnorm": -0.5957,
+          "cos_ext_total": -0.49413
+        },
+        {
+          "pi": 16,
+          "item_id": "qsha256:b68560eece334f1a",
+          "status": "complete",
+          "n_cuts": 198,
+          "sp_ext": -0.11425,
+          "sp_total": -0.0643,
+          "sp_rand": 0.07878,
+          "sp_ext_partial_cut": -0.12824,
+          "sp_ext_partial_cut_hnorm": -0.40824,
+          "cos_ext_total": -0.65319
+        },
+        {
+          "pi": 17,
+          "item_id": "qsha256:734fc5cfd0167e4d",
+          "status": "complete",
+          "n_cuts": 124,
+          "sp_ext": -0.02048,
+          "sp_total": -0.08581,
+          "sp_rand": -0.00366,
+          "sp_ext_partial_cut": -0.05,
+          "sp_ext_partial_cut_hnorm": -0.32545,
+          "cos_ext_total": -0.77086
+        },
+        {
+          "pi": 18,
+          "item_id": "qsha256:e7214377cc5a4cf4",
+          "status": "complete",
+          "n_cuts": 176,
+          "sp_ext": -0.15661,
+          "sp_total": -0.03204,
+          "sp_rand": -0.05316,
+          "sp_ext_partial_cut": -0.15099,
+          "sp_ext_partial_cut_hnorm": -0.32268,
+          "cos_ext_total": -0.57701
+        },
+        {
+          "pi": 19,
+          "item_id": "qsha256:359ec0f6a43944fe",
+          "status": "complete",
+          "n_cuts": 214,
+          "sp_ext": -0.24311,
+          "sp_total": 0.15744,
+          "sp_rand": 0.00583,
+          "sp_ext_partial_cut": -0.24082,
+          "sp_ext_partial_cut_hnorm": -0.46056,
+          "cos_ext_total": -0.64096
+        },
+        {
+          "pi": 20,
+          "item_id": "qsha256:25c198f3f32f1d49",
+          "status": "complete",
+          "n_cuts": 201,
+          "sp_ext": -0.26431,
+          "sp_total": 0.18378,
+          "sp_rand": 0.20769,
+          "sp_ext_partial_cut": -0.26361,
+          "sp_ext_partial_cut_hnorm": -0.48817,
+          "cos_ext_total": -0.70056
+        },
+        {
+          "pi": 21,
+          "item_id": "qsha256:5ae6220979ef6122",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.40566,
+          "sp_total": 0.16787,
+          "sp_rand": 0.03771,
+          "sp_ext_partial_cut": -0.35581,
+          "sp_ext_partial_cut_hnorm": -0.47086,
+          "cos_ext_total": -0.44008
+        },
+        {
+          "pi": 22,
+          "item_id": "qsha256:7fb4a4413fa262bc",
+          "status": "complete",
+          "n_cuts": 133,
+          "sp_ext": -0.39925,
+          "sp_total": 0.24914,
+          "sp_rand": 0.32023,
+          "sp_ext_partial_cut": -0.41016,
+          "sp_ext_partial_cut_hnorm": -0.65277,
+          "cos_ext_total": -0.74611
+        },
+        {
+          "pi": 23,
+          "item_id": "qsha256:c406c3f910a1cdc7",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.35307,
+          "sp_total": 0.15857,
+          "sp_rand": -0.18672,
+          "sp_ext_partial_cut": -0.37207,
+          "sp_ext_partial_cut_hnorm": -0.52817,
+          "cos_ext_total": -0.52881
+        }
+      ]
+    },
+    "legacy-in-sample__disjoint": {
+      "analysis": "legacy-in-sample",
+      "te_partition": "disjoint",
+      "n_valid": 23,
+      "sp_ext": {
+        "n": 23,
+        "mean": -0.30433347826086954,
+        "ci_lo": -0.3660656739130434,
+        "ci_hi": -0.2441671521739131
+      },
+      "sp_ext_partial_cut": {
+        "n": 23,
+        "mean": -0.3049421739130435,
+        "ci_lo": -0.36679266304347824,
+        "ci_hi": -0.24592481521739132
+      },
+      "sp_ext_partial_cut_hnorm": {
+        "n": 23,
+        "mean": -0.49420652173913043,
+        "ci_lo": -0.535723358695652,
+        "ci_hi": -0.45364842391304344
+      },
+      "sp_total": {
+        "n": 23,
+        "mean": 0.08741434782608694,
+        "ci_lo": 0.025677565217391302,
+        "ci_hi": 0.15513326086956522
+      },
+      "sp_rand": {
+        "n": 23,
+        "mean": -0.04739,
+        "ci_lo": -0.13667327173913044,
+        "ci_hi": 0.038447478260869514
+      },
+      "cos_ext_total": {
+        "n": 23,
+        "mean": -0.4791534782608696,
+        "ci_lo": -0.5322748695652175,
+        "ci_hi": -0.4164237717391304
+      },
+      "items": [
+        {
+          "pi": 0,
+          "item_id": "qsha256:072bc7ea0ded756d",
+          "status": "complete",
+          "n_cuts": 117,
+          "sp_ext": -0.23506,
+          "sp_total": 0.02234,
+          "sp_rand": -0.51315,
+          "sp_ext_partial_cut": -0.23429,
+          "sp_ext_partial_cut_hnorm": -0.52506,
+          "cos_ext_total": -0.52838
+        },
+        {
+          "pi": 1,
+          "item_id": "qsha256:58413546667ee24b",
+          "status": "complete",
+          "n_cuts": 156,
+          "sp_ext": -0.21079,
+          "sp_total": 0.0763,
+          "sp_rand": 0.0339,
+          "sp_ext_partial_cut": -0.20194,
+          "sp_ext_partial_cut_hnorm": -0.44397,
+          "cos_ext_total": -0.48278
+        },
+        {
+          "pi": 2,
+          "item_id": "qsha256:5c12d19bc40ccb16",
+          "status": "complete",
+          "n_cuts": 182,
+          "sp_ext": -0.35648,
+          "sp_total": 0.08167,
+          "sp_rand": -0.12891,
+          "sp_ext_partial_cut": -0.3547,
+          "sp_ext_partial_cut_hnorm": -0.50063,
+          "cos_ext_total": -0.56965
+        },
+        {
+          "pi": 3,
+          "item_id": "qsha256:3661f337cdd61742",
+          "status": "complete",
+          "n_cuts": 123,
+          "sp_ext": -0.42236,
+          "sp_total": 0.29008,
+          "sp_rand": -0.07256,
+          "sp_ext_partial_cut": -0.45517,
+          "sp_ext_partial_cut_hnorm": -0.55503,
+          "cos_ext_total": -0.52639
+        },
+        {
+          "pi": 4,
+          "item_id": "qsha256:9db7bd1983f7955f",
+          "status": "complete",
+          "n_cuts": 189,
+          "sp_ext": -0.16407,
+          "sp_total": 0.20423,
+          "sp_rand": -0.23899,
+          "sp_ext_partial_cut": -0.1607,
+          "sp_ext_partial_cut_hnorm": -0.32981,
+          "cos_ext_total": -0.55716
+        },
+        {
+          "pi": 5,
+          "item_id": "qsha256:016c0e367032d67b",
+          "status": "complete",
+          "n_cuts": 156,
+          "sp_ext": -0.59306,
+          "sp_total": 0.55605,
+          "sp_rand": -0.58711,
+          "sp_ext_partial_cut": -0.59592,
+          "sp_ext_partial_cut_hnorm": -0.42076,
+          "cos_ext_total": -0.1512
+        },
+        {
+          "pi": 6,
+          "item_id": "qsha256:609823264eda9400",
+          "status": "complete",
+          "n_cuts": 124,
+          "sp_ext": -0.30591,
+          "sp_total": -0.06673,
+          "sp_rand": 0.20411,
+          "sp_ext_partial_cut": -0.28439,
+          "sp_ext_partial_cut_hnorm": -0.65777,
+          "cos_ext_total": -0.5189
+        },
+        {
+          "pi": 7,
+          "item_id": "qsha256:6361a8cf3e14d3ff",
+          "status": "complete",
+          "n_cuts": 182,
+          "sp_ext": -0.55371,
+          "sp_total": 0.06398,
+          "sp_rand": -0.06549,
+          "sp_ext_partial_cut": -0.56427,
+          "sp_ext_partial_cut_hnorm": -0.59884,
+          "cos_ext_total": -0.12808
+        },
+        {
+          "pi": 8,
+          "item_id": "qsha256:26a54205c955af85",
+          "status": "complete",
+          "n_cuts": 215,
+          "sp_ext": -0.38126,
+          "sp_total": 0.07715,
+          "sp_rand": -0.05522,
+          "sp_ext_partial_cut": -0.3706,
+          "sp_ext_partial_cut_hnorm": -0.52326,
+          "cos_ext_total": -0.4658
+        },
+        {
+          "pi": 9,
+          "item_id": "qsha256:4cdf0d4e71f5aff4",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.2432,
+          "sp_total": -0.10466,
+          "sp_rand": -0.15203,
+          "sp_ext_partial_cut": -0.24413,
+          "sp_ext_partial_cut_hnorm": -0.64421,
+          "cos_ext_total": -0.56022
+        },
+        {
+          "pi": 11,
+          "item_id": "qsha256:7f1da596fbca8c4b",
+          "status": "complete",
+          "n_cuts": 215,
+          "sp_ext": -0.24016,
+          "sp_total": 0.16163,
+          "sp_rand": 0.0033,
+          "sp_ext_partial_cut": -0.23952,
+          "sp_ext_partial_cut_hnorm": -0.48001,
+          "cos_ext_total": -0.58284
+        },
+        {
+          "pi": 12,
+          "item_id": "qsha256:e58257d5660eb1f2",
+          "status": "complete",
+          "n_cuts": 210,
+          "sp_ext": -0.2869,
+          "sp_total": -0.08152,
+          "sp_rand": -0.00971,
+          "sp_ext_partial_cut": -0.28403,
+          "sp_ext_partial_cut_hnorm": -0.44689,
+          "cos_ext_total": -0.45508
+        },
+        {
+          "pi": 13,
+          "item_id": "qsha256:21d53f80a66e9580",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.13335,
+          "sp_total": -0.14165,
+          "sp_rand": 0.36691,
+          "sp_ext_partial_cut": -0.13337,
+          "sp_ext_partial_cut_hnorm": -0.50504,
+          "cos_ext_total": -0.54792
+        },
+        {
+          "pi": 14,
+          "item_id": "qsha256:4ee05d269f5bcec1",
+          "status": "complete",
+          "n_cuts": 192,
+          "sp_ext": -0.17118,
+          "sp_total": -0.04451,
+          "sp_rand": -0.21569,
+          "sp_ext_partial_cut": -0.17111,
+          "sp_ext_partial_cut_hnorm": -0.49759,
+          "cos_ext_total": -0.51408
+        },
+        {
+          "pi": 15,
+          "item_id": "qsha256:fc87decc5ec5c7c2",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.49651,
+          "sp_total": 0.19051,
+          "sp_rand": -0.06603,
+          "sp_ext_partial_cut": -0.50278,
+          "sp_ext_partial_cut_hnorm": -0.6076,
+          "cos_ext_total": -0.42838
+        },
+        {
+          "pi": 16,
+          "item_id": "qsha256:b68560eece334f1a",
+          "status": "complete",
+          "n_cuts": 198,
+          "sp_ext": -0.08618,
+          "sp_total": -0.0643,
+          "sp_rand": 0.07878,
+          "sp_ext_partial_cut": -0.09844,
+          "sp_ext_partial_cut_hnorm": -0.36291,
+          "cos_ext_total": -0.67538
+        },
+        {
+          "pi": 17,
+          "item_id": "qsha256:734fc5cfd0167e4d",
+          "status": "complete",
+          "n_cuts": 124,
+          "sp_ext": -0.03686,
+          "sp_total": -0.08581,
+          "sp_rand": -0.00366,
+          "sp_ext_partial_cut": -0.0664,
+          "sp_ext_partial_cut_hnorm": -0.33117,
+          "cos_ext_total": -0.5837
+        },
+        {
+          "pi": 18,
+          "item_id": "qsha256:e7214377cc5a4cf4",
+          "status": "complete",
+          "n_cuts": 176,
+          "sp_ext": -0.20326,
+          "sp_total": -0.03204,
+          "sp_rand": -0.05316,
+          "sp_ext_partial_cut": -0.19925,
+          "sp_ext_partial_cut_hnorm": -0.35754,
+          "cos_ext_total": -0.46077
+        },
+        {
+          "pi": 19,
+          "item_id": "qsha256:359ec0f6a43944fe",
+          "status": "complete",
+          "n_cuts": 214,
+          "sp_ext": -0.29235,
+          "sp_total": 0.15744,
+          "sp_rand": 0.00583,
+          "sp_ext_partial_cut": -0.28993,
+          "sp_ext_partial_cut_hnorm": -0.50005,
+          "cos_ext_total": -0.47573
+        },
+        {
+          "pi": 20,
+          "item_id": "qsha256:25c198f3f32f1d49",
+          "status": "complete",
+          "n_cuts": 201,
+          "sp_ext": -0.23152,
+          "sp_total": 0.18332,
+          "sp_rand": 0.20769,
+          "sp_ext_partial_cut": -0.23072,
+          "sp_ext_partial_cut_hnorm": -0.40847,
+          "cos_ext_total": -0.66211
+        },
+        {
+          "pi": 21,
+          "item_id": "qsha256:5ae6220979ef6122",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.4445,
+          "sp_total": 0.16787,
+          "sp_rand": 0.03771,
+          "sp_ext_partial_cut": -0.3932,
+          "sp_ext_partial_cut_hnorm": -0.4626,
+          "cos_ext_total": -0.27947
+        },
+        {
+          "pi": 22,
+          "item_id": "qsha256:7fb4a4413fa262bc",
+          "status": "complete",
+          "n_cuts": 133,
+          "sp_ext": -0.50271,
+          "sp_total": 0.24061,
+          "sp_rand": 0.32023,
+          "sp_ext_partial_cut": -0.5115,
+          "sp_ext_partial_cut_hnorm": -0.6793,
+          "cos_ext_total": -0.59292
+        },
+        {
+          "pi": 23,
+          "item_id": "qsha256:c406c3f910a1cdc7",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.40829,
+          "sp_total": 0.15857,
+          "sp_rand": -0.18672,
+          "sp_ext_partial_cut": -0.42731,
+          "sp_ext_partial_cut_hnorm": -0.52824,
+          "cos_ext_total": -0.27359
+        }
+      ]
+    },
+    "crossfit__legacy-overlap": {
+      "analysis": "crossfit",
+      "te_partition": "legacy-overlap",
+      "n_valid": 23,
+      "sp_ext": {
+        "n": 23,
+        "mean": -0.27054217391304347,
+        "ci_lo": -0.3242148586956521,
+        "ci_hi": -0.2205712391304348
+      },
+      "sp_ext_partial_cut": {
+        "n": 23,
+        "mean": -0.27214782608695653,
+        "ci_lo": -0.3273211086956522,
+        "ci_hi": -0.22208285869565222
+      },
+      "sp_ext_partial_cut_hnorm": {
+        "n": 23,
+        "mean": -0.5002447826086958,
+        "ci_lo": -0.5338405760869566,
+        "ci_hi": -0.46709519565217394
+      },
+      "sp_total": {
+        "n": 23,
+        "mean": 0.08068826086956521,
+        "ci_lo": 0.022606750000000002,
+        "ci_hi": 0.14652680434782603
+      },
+      "sp_rand": {
+        "n": 23,
+        "mean": -0.020151739130434786,
+        "ci_lo": -0.11979686956521737,
+        "ci_hi": 0.0749932934782608
+      },
+      "cos_ext_total": {
+        "n": 23,
+        "mean": -0.7387382608695653,
+        "ci_lo": -0.7403161195652173,
+        "ci_hi": -0.7372225652173914
+      },
+      "items": [
+        {
+          "pi": 0,
+          "item_id": "qsha256:072bc7ea0ded756d",
+          "status": "complete",
+          "n_cuts": 117,
+          "sp_ext": -0.15912,
+          "sp_total": -0.00616,
+          "sp_rand": -0.51315,
+          "sp_ext_partial_cut": -0.15629,
+          "sp_ext_partial_cut_hnorm": -0.45603,
+          "cos_ext_total": -0.73626
+        },
+        {
+          "pi": 1,
+          "item_id": "qsha256:58413546667ee24b",
+          "status": "complete",
+          "n_cuts": 156,
+          "sp_ext": -0.27049,
+          "sp_total": 0.06868,
+          "sp_rand": 0.0339,
+          "sp_ext_partial_cut": -0.26363,
+          "sp_ext_partial_cut_hnorm": -0.49088,
+          "cos_ext_total": -0.73821
+        },
+        {
+          "pi": 2,
+          "item_id": "qsha256:5c12d19bc40ccb16",
+          "status": "complete",
+          "n_cuts": 182,
+          "sp_ext": -0.29911,
+          "sp_total": 0.08081,
+          "sp_rand": -0.12891,
+          "sp_ext_partial_cut": -0.29677,
+          "sp_ext_partial_cut_hnorm": -0.43431,
+          "cos_ext_total": -0.74007
+        },
+        {
+          "pi": 3,
+          "item_id": "qsha256:3661f337cdd61742",
+          "status": "complete",
+          "n_cuts": 123,
+          "sp_ext": -0.44574,
+          "sp_total": 0.31178,
+          "sp_rand": -0.07256,
+          "sp_ext_partial_cut": -0.47603,
+          "sp_ext_partial_cut_hnorm": -0.57369,
+          "cos_ext_total": -0.73956
+        },
+        {
+          "pi": 4,
+          "item_id": "qsha256:9db7bd1983f7955f",
+          "status": "complete",
+          "n_cuts": 189,
+          "sp_ext": -0.23492,
+          "sp_total": 0.04831,
+          "sp_rand": -0.23899,
+          "sp_ext_partial_cut": -0.22966,
+          "sp_ext_partial_cut_hnorm": -0.4619,
+          "cos_ext_total": -0.73308
+        },
+        {
+          "pi": 5,
+          "item_id": "qsha256:016c0e367032d67b",
+          "status": "complete",
+          "n_cuts": 156,
+          "sp_ext": -0.62766,
+          "sp_total": 0.56412,
+          "sp_rand": -0.58711,
+          "sp_ext_partial_cut": -0.63148,
+          "sp_ext_partial_cut_hnorm": -0.54059,
+          "cos_ext_total": -0.73757
+        },
+        {
+          "pi": 6,
+          "item_id": "qsha256:609823264eda9400",
+          "status": "complete",
+          "n_cuts": 124,
+          "sp_ext": -0.21265,
+          "sp_total": -0.06281,
+          "sp_rand": 0.20411,
+          "sp_ext_partial_cut": -0.19968,
+          "sp_ext_partial_cut_hnorm": -0.63687,
+          "cos_ext_total": -0.73831
+        },
+        {
+          "pi": 7,
+          "item_id": "qsha256:6361a8cf3e14d3ff",
+          "status": "complete",
+          "n_cuts": 182,
+          "sp_ext": -0.30663,
+          "sp_total": 0.1422,
+          "sp_rand": -0.06549,
+          "sp_ext_partial_cut": -0.33795,
+          "sp_ext_partial_cut_hnorm": -0.58011,
+          "cos_ext_total": -0.74666
+        },
+        {
+          "pi": 8,
+          "item_id": "qsha256:26a54205c955af85",
+          "status": "complete",
+          "n_cuts": 215,
+          "sp_ext": -0.32362,
+          "sp_total": 0.10912,
+          "sp_rand": -0.05522,
+          "sp_ext_partial_cut": -0.31382,
+          "sp_ext_partial_cut_hnorm": -0.48276,
+          "cos_ext_total": -0.74007
+        },
+        {
+          "pi": 9,
+          "item_id": "qsha256:4cdf0d4e71f5aff4",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.20693,
+          "sp_total": -0.08509,
+          "sp_rand": -0.15203,
+          "sp_ext_partial_cut": -0.20725,
+          "sp_ext_partial_cut_hnorm": -0.62504,
+          "cos_ext_total": -0.73675
+        },
+        {
+          "pi": 11,
+          "item_id": "qsha256:7f1da596fbca8c4b",
+          "status": "complete",
+          "n_cuts": 215,
+          "sp_ext": -0.21132,
+          "sp_total": 0.00958,
+          "sp_rand": 0.44662,
+          "sp_ext_partial_cut": -0.21067,
+          "sp_ext_partial_cut_hnorm": -0.4614,
+          "cos_ext_total": -0.7339
+        },
+        {
+          "pi": 12,
+          "item_id": "qsha256:e58257d5660eb1f2",
+          "status": "complete",
+          "n_cuts": 210,
+          "sp_ext": -0.20862,
+          "sp_total": 0.01273,
+          "sp_rand": 0.01857,
+          "sp_ext_partial_cut": -0.20539,
+          "sp_ext_partial_cut_hnorm": -0.40869,
+          "cos_ext_total": -0.74525
+        },
+        {
+          "pi": 13,
+          "item_id": "qsha256:21d53f80a66e9580",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.10613,
+          "sp_total": -0.11869,
+          "sp_rand": 0.15586,
+          "sp_ext_partial_cut": -0.10667,
+          "sp_ext_partial_cut_hnorm": -0.49033,
+          "cos_ext_total": -0.73896
+        },
+        {
+          "pi": 14,
+          "item_id": "qsha256:4ee05d269f5bcec1",
+          "status": "complete",
+          "n_cuts": 192,
+          "sp_ext": -0.15157,
+          "sp_total": -0.02092,
+          "sp_rand": 0.32518,
+          "sp_ext_partial_cut": -0.15155,
+          "sp_ext_partial_cut_hnorm": -0.49951,
+          "cos_ext_total": -0.74019
+        },
+        {
+          "pi": 15,
+          "item_id": "qsha256:fc87decc5ec5c7c2",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.41447,
+          "sp_total": 0.25012,
+          "sp_rand": 0.02643,
+          "sp_ext_partial_cut": -0.42505,
+          "sp_ext_partial_cut_hnorm": -0.57372,
+          "cos_ext_total": -0.74326
+        },
+        {
+          "pi": 16,
+          "item_id": "qsha256:b68560eece334f1a",
+          "status": "complete",
+          "n_cuts": 198,
+          "sp_ext": -0.09609,
+          "sp_total": -0.05724,
+          "sp_rand": -0.09173,
+          "sp_ext_partial_cut": -0.11066,
+          "sp_ext_partial_cut_hnorm": -0.38944,
+          "cos_ext_total": -0.73991
+        },
+        {
+          "pi": 17,
+          "item_id": "qsha256:734fc5cfd0167e4d",
+          "status": "complete",
+          "n_cuts": 124,
+          "sp_ext": -0.07218,
+          "sp_total": -0.11847,
+          "sp_rand": -0.15954,
+          "sp_ext_partial_cut": -0.09301,
+          "sp_ext_partial_cut_hnorm": -0.37673,
+          "cos_ext_total": -0.73237
+        },
+        {
+          "pi": 18,
+          "item_id": "qsha256:e7214377cc5a4cf4",
+          "status": "complete",
+          "n_cuts": 176,
+          "sp_ext": -0.16604,
+          "sp_total": 0.00077,
+          "sp_rand": 0.16877,
+          "sp_ext_partial_cut": -0.16079,
+          "sp_ext_partial_cut_hnorm": -0.35275,
+          "cos_ext_total": -0.74155
+        },
+        {
+          "pi": 19,
+          "item_id": "qsha256:359ec0f6a43944fe",
+          "status": "complete",
+          "n_cuts": 214,
+          "sp_ext": -0.31163,
+          "sp_total": 0.13377,
+          "sp_rand": -0.29066,
+          "sp_ext_partial_cut": -0.30963,
+          "sp_ext_partial_cut_hnorm": -0.52881,
+          "cos_ext_total": -0.73807
+        },
+        {
+          "pi": 20,
+          "item_id": "qsha256:25c198f3f32f1d49",
+          "status": "complete",
+          "n_cuts": 201,
+          "sp_ext": -0.26003,
+          "sp_total": 0.05812,
+          "sp_rand": -0.15775,
+          "sp_ext_partial_cut": -0.25849,
+          "sp_ext_partial_cut_hnorm": -0.46524,
+          "cos_ext_total": -0.73429
+        },
+        {
+          "pi": 21,
+          "item_id": "qsha256:5ae6220979ef6122",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.3568,
+          "sp_total": 0.22014,
+          "sp_rand": 0.15551,
+          "sp_ext_partial_cut": -0.30521,
+          "sp_ext_partial_cut_hnorm": -0.47725,
+          "cos_ext_total": -0.74226
+        },
+        {
+          "pi": 22,
+          "item_id": "qsha256:7fb4a4413fa262bc",
+          "status": "complete",
+          "n_cuts": 133,
+          "sp_ext": -0.40095,
+          "sp_total": 0.12084,
+          "sp_rand": 0.25103,
+          "sp_ext_partial_cut": -0.41706,
+          "sp_ext_partial_cut_hnorm": -0.66261,
+          "cos_ext_total": -0.7325
+        },
+        {
+          "pi": 23,
+          "item_id": "qsha256:c406c3f910a1cdc7",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.37977,
+          "sp_total": 0.19412,
+          "sp_rand": 0.26367,
+          "sp_ext_partial_cut": -0.39266,
+          "sp_ext_partial_cut_hnorm": -0.53697,
+          "cos_ext_total": -0.74193
+        }
+      ]
+    },
+    "crossfit__disjoint": {
+      "analysis": "crossfit",
+      "te_partition": "disjoint",
+      "n_valid": 23,
+      "sp_ext": {
+        "n": 23,
+        "mean": -0.3032391304347826,
+        "ci_lo": -0.35525505434782606,
+        "ci_hi": -0.2539222717391304
+      },
+      "sp_ext_partial_cut": {
+        "n": 23,
+        "mean": -0.30381434782608696,
+        "ci_lo": -0.35702761956521745,
+        "ci_hi": -0.25430175
+      },
+      "sp_ext_partial_cut_hnorm": {
+        "n": 23,
+        "mean": -0.5181769565217391,
+        "ci_lo": -0.5507597934782609,
+        "ci_hi": -0.48598443478260867
+      },
+      "sp_total": {
+        "n": 23,
+        "mean": 0.08023782608695652,
+        "ci_lo": 0.02219822826086956,
+        "ci_hi": 0.1461085652173913
+      },
+      "sp_rand": {
+        "n": 23,
+        "mean": -0.020151739130434786,
+        "ci_lo": -0.11979686956521737,
+        "ci_hi": 0.0749932934782608
+      },
+      "cos_ext_total": {
+        "n": 23,
+        "mean": -0.6722130434782608,
+        "ci_lo": -0.674460902173913,
+        "ci_hi": -0.6700873695652175
+      },
+      "items": [
+        {
+          "pi": 0,
+          "item_id": "qsha256:072bc7ea0ded756d",
+          "status": "complete",
+          "n_cuts": 117,
+          "sp_ext": -0.18849,
+          "sp_total": -0.00615,
+          "sp_rand": -0.51315,
+          "sp_ext_partial_cut": -0.18654,
+          "sp_ext_partial_cut_hnorm": -0.484,
+          "cos_ext_total": -0.67306
+        },
+        {
+          "pi": 1,
+          "item_id": "qsha256:58413546667ee24b",
+          "status": "complete",
+          "n_cuts": 156,
+          "sp_ext": -0.30218,
+          "sp_total": 0.06718,
+          "sp_rand": 0.0339,
+          "sp_ext_partial_cut": -0.296,
+          "sp_ext_partial_cut_hnorm": -0.51143,
+          "cos_ext_total": -0.6698
+        },
+        {
+          "pi": 2,
+          "item_id": "qsha256:5c12d19bc40ccb16",
+          "status": "complete",
+          "n_cuts": 182,
+          "sp_ext": -0.33173,
+          "sp_total": 0.08061,
+          "sp_rand": -0.12891,
+          "sp_ext_partial_cut": -0.3296,
+          "sp_ext_partial_cut_hnorm": -0.46038,
+          "cos_ext_total": -0.67191
+        },
+        {
+          "pi": 3,
+          "item_id": "qsha256:3661f337cdd61742",
+          "status": "complete",
+          "n_cuts": 123,
+          "sp_ext": -0.46937,
+          "sp_total": 0.3106,
+          "sp_rand": -0.07256,
+          "sp_ext_partial_cut": -0.49816,
+          "sp_ext_partial_cut_hnorm": -0.5899,
+          "cos_ext_total": -0.66838
+        },
+        {
+          "pi": 4,
+          "item_id": "qsha256:9db7bd1983f7955f",
+          "status": "complete",
+          "n_cuts": 189,
+          "sp_ext": -0.27492,
+          "sp_total": 0.04774,
+          "sp_rand": -0.23899,
+          "sp_ext_partial_cut": -0.26836,
+          "sp_ext_partial_cut_hnorm": -0.49398,
+          "cos_ext_total": -0.66435
+        },
+        {
+          "pi": 5,
+          "item_id": "qsha256:016c0e367032d67b",
+          "status": "complete",
+          "n_cuts": 156,
+          "sp_ext": -0.63535,
+          "sp_total": 0.56379,
+          "sp_rand": -0.58711,
+          "sp_ext_partial_cut": -0.63907,
+          "sp_ext_partial_cut_hnorm": -0.53494,
+          "cos_ext_total": -0.67523
+        },
+        {
+          "pi": 6,
+          "item_id": "qsha256:609823264eda9400",
+          "status": "complete",
+          "n_cuts": 124,
+          "sp_ext": -0.26752,
+          "sp_total": -0.06399,
+          "sp_rand": 0.20411,
+          "sp_ext_partial_cut": -0.2497,
+          "sp_ext_partial_cut_hnorm": -0.64066,
+          "cos_ext_total": -0.67049
+        },
+        {
+          "pi": 7,
+          "item_id": "qsha256:6361a8cf3e14d3ff",
+          "status": "complete",
+          "n_cuts": 182,
+          "sp_ext": -0.35238,
+          "sp_total": 0.14193,
+          "sp_rand": -0.06549,
+          "sp_ext_partial_cut": -0.37961,
+          "sp_ext_partial_cut_hnorm": -0.59572,
+          "cos_ext_total": -0.68604
+        },
+        {
+          "pi": 8,
+          "item_id": "qsha256:26a54205c955af85",
+          "status": "complete",
+          "n_cuts": 215,
+          "sp_ext": -0.3601,
+          "sp_total": 0.10855,
+          "sp_rand": -0.05522,
+          "sp_ext_partial_cut": -0.35025,
+          "sp_ext_partial_cut_hnorm": -0.50596,
+          "cos_ext_total": -0.67473
+        },
+        {
+          "pi": 9,
+          "item_id": "qsha256:4cdf0d4e71f5aff4",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.25871,
+          "sp_total": -0.08543,
+          "sp_rand": -0.15203,
+          "sp_ext_partial_cut": -0.25984,
+          "sp_ext_partial_cut_hnorm": -0.64664,
+          "cos_ext_total": -0.67099
+        },
+        {
+          "pi": 11,
+          "item_id": "qsha256:7f1da596fbca8c4b",
+          "status": "complete",
+          "n_cuts": 215,
+          "sp_ext": -0.24935,
+          "sp_total": 0.00979,
+          "sp_rand": 0.44662,
+          "sp_ext_partial_cut": -0.24853,
+          "sp_ext_partial_cut_hnorm": -0.49028,
+          "cos_ext_total": -0.66555
+        },
+        {
+          "pi": 12,
+          "item_id": "qsha256:e58257d5660eb1f2",
+          "status": "complete",
+          "n_cuts": 210,
+          "sp_ext": -0.23555,
+          "sp_total": 0.01183,
+          "sp_rand": 0.01857,
+          "sp_ext_partial_cut": -0.23252,
+          "sp_ext_partial_cut_hnorm": -0.42799,
+          "cos_ext_total": -0.67695
+        },
+        {
+          "pi": 13,
+          "item_id": "qsha256:21d53f80a66e9580",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.15438,
+          "sp_total": -0.11902,
+          "sp_rand": 0.15586,
+          "sp_ext_partial_cut": -0.15522,
+          "sp_ext_partial_cut_hnorm": -0.50776,
+          "cos_ext_total": -0.67156
+        },
+        {
+          "pi": 14,
+          "item_id": "qsha256:4ee05d269f5bcec1",
+          "status": "complete",
+          "n_cuts": 192,
+          "sp_ext": -0.17555,
+          "sp_total": -0.02112,
+          "sp_rand": 0.32518,
+          "sp_ext_partial_cut": -0.17554,
+          "sp_ext_partial_cut_hnorm": -0.50121,
+          "cos_ext_total": -0.67427
+        },
+        {
+          "pi": 15,
+          "item_id": "qsha256:fc87decc5ec5c7c2",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.44935,
+          "sp_total": 0.24953,
+          "sp_rand": 0.02643,
+          "sp_ext_partial_cut": -0.45828,
+          "sp_ext_partial_cut_hnorm": -0.60071,
+          "cos_ext_total": -0.6765
+        },
+        {
+          "pi": 16,
+          "item_id": "qsha256:b68560eece334f1a",
+          "status": "complete",
+          "n_cuts": 198,
+          "sp_ext": -0.12573,
+          "sp_total": -0.05729,
+          "sp_rand": -0.09173,
+          "sp_ext_partial_cut": -0.13851,
+          "sp_ext_partial_cut_hnorm": -0.416,
+          "cos_ext_total": -0.66638
+        },
+        {
+          "pi": 17,
+          "item_id": "qsha256:734fc5cfd0167e4d",
+          "status": "complete",
+          "n_cuts": 124,
+          "sp_ext": -0.09523,
+          "sp_total": -0.11887,
+          "sp_rand": -0.15954,
+          "sp_ext_partial_cut": -0.10896,
+          "sp_ext_partial_cut_hnorm": -0.38889,
+          "cos_ext_total": -0.66725
+        },
+        {
+          "pi": 18,
+          "item_id": "qsha256:e7214377cc5a4cf4",
+          "status": "complete",
+          "n_cuts": 176,
+          "sp_ext": -0.19045,
+          "sp_total": 0.00048,
+          "sp_rand": 0.16877,
+          "sp_ext_partial_cut": -0.18536,
+          "sp_ext_partial_cut_hnorm": -0.37192,
+          "cos_ext_total": -0.67666
+        },
+        {
+          "pi": 19,
+          "item_id": "qsha256:359ec0f6a43944fe",
+          "status": "complete",
+          "n_cuts": 214,
+          "sp_ext": -0.33764,
+          "sp_total": 0.1332,
+          "sp_rand": -0.29066,
+          "sp_ext_partial_cut": -0.33575,
+          "sp_ext_partial_cut_hnorm": -0.5384,
+          "cos_ext_total": -0.6729
+        },
+        {
+          "pi": 20,
+          "item_id": "qsha256:25c198f3f32f1d49",
+          "status": "complete",
+          "n_cuts": 201,
+          "sp_ext": -0.29723,
+          "sp_total": 0.05823,
+          "sp_rand": -0.15775,
+          "sp_ext_partial_cut": -0.29576,
+          "sp_ext_partial_cut_hnorm": -0.50552,
+          "cos_ext_total": -0.6621
+        },
+        {
+          "pi": 21,
+          "item_id": "qsha256:5ae6220979ef6122",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.38002,
+          "sp_total": 0.22015,
+          "sp_rand": 0.15551,
+          "sp_ext_partial_cut": -0.32825,
+          "sp_ext_partial_cut_hnorm": -0.47897,
+          "cos_ext_total": -0.67878
+        },
+        {
+          "pi": 22,
+          "item_id": "qsha256:7fb4a4413fa262bc",
+          "status": "complete",
+          "n_cuts": 133,
+          "sp_ext": -0.43334,
+          "sp_total": 0.12041,
+          "sp_rand": 0.25103,
+          "sp_ext_partial_cut": -0.44634,
+          "sp_ext_partial_cut_hnorm": -0.67584,
+          "cos_ext_total": -0.66884
+        },
+        {
+          "pi": 23,
+          "item_id": "qsha256:c406c3f910a1cdc7",
+          "status": "complete",
+          "n_cuts": 232,
+          "sp_ext": -0.40993,
+          "sp_total": 0.19332,
+          "sp_rand": 0.26367,
+          "sp_ext_partial_cut": -0.42158,
+          "sp_ext_partial_cut_hnorm": -0.55097,
+          "cos_ext_total": -0.67818
+        }
+      ]
+    }
+  }
+}
